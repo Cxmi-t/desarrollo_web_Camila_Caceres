@@ -1,0 +1,15 @@
+cl\uchile\dcc\cc5002\Tarea4\model\Ave.class
+cl\uchile\dcc\cc5002\Tarea4\controller\AvistamientoController.class
+cl\uchile\dcc\cc5002\Tarea4\model\LogEntry.class
+cl\uchile\dcc\cc5002\Tarea4\repository\RegistroRepository.class
+cl\uchile\dcc\cc5002\Tarea4\model\Registro.class
+cl\uchile\dcc\cc5002\Tarea4\model\Avistamiento.class
+cl\uchile\dcc\cc5002\Tarea4\repository\NotaRepository.class
+cl\uchile\dcc\cc5002\Tarea4\controller\AdminRegistrosController.class
+cl\uchile\dcc\cc5002\Tarea4\repository\LogRepository.class
+cl\uchile\dcc\cc5002\Tarea4\config\SecurityConfig.class
+cl\uchile\dcc\cc5002\Tarea4\model\Comuna.class
+cl\uchile\dcc\cc5002\Tarea4\model\Voluntario.class
+cl\uchile\dcc\cc5002\Tarea4\repository\AvistamientoRepository.class
+cl\uchile\dcc\cc5002\Tarea4\model\Nota.class
+cl\uchile\dcc\cc5002\Tarea4\Tarea4Application.class

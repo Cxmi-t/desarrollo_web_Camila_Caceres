@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Mensajes de Log</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 24px; background: #f6f7f9; color: #222; }
+        .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+        table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; }
+        th, td { border: 1px solid #ddd; padding: 10px 12px; text-align: left; font-size: 14px; }
+        th { background: #eef1f5; }
+    </style>
+</head>
+<body>
+    <div class="topbar">
+        <h1>Mensajes de Log</h1>
+        <div>
+            <a href="/">Inicio</a> |
+            <a href="/admin-registros">Admin Registros</a> |
+            <a href="/estadisticas-registros">Estadísticas</a>
+        </div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Fecha</th>
+                <th>Mensaje</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr th:each="log : ${logs}">
+                <td th:text="${log.id}"></td>
+                <td th:text="${log.fecha}"></td>
+                <td th:text="${log.mensaje}"></td>
+            </tr>
+            <tr th:if="${#lists.isEmpty(logs)}">
+                <td colspan="3">No hay mensajes registrados en el log.</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
